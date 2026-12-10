@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Harshavardhan 👋
 
-<!--
-**harshareddy2130/harshareddy2130** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Undergraduate at CBIT, Hyderabad
+Class of 2028 | CGPA: 9.09/10
 
-Here are some ideas to get you started:
+## Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Data Analytics
+- Generative AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Python
+- SQL
+- Data Structures and Algorithms
+- Statistics
+- Machine Learning
+
+## Current Project
+### JARVIS - Personal AI Assistant
+An ongoing local-first AI desktop assistant
+being developed using Python and FastAPI.
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/sri-harshavardhan-reddy-voladri-607544372
